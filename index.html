@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Propuestas web – Moto Partes Montería · KuantisDev</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F1EC;--sf:#FFFFFF;--fg:#141414;--mut:#4A4A4A;--ln:#DDD5C9;--act:#B23A08}
+@media (prefers-color-scheme: dark){:root{--bg:#0E0E0E;--sf:#181818;--fg:#F5F5F5;--mut:#BDBDBD;--ln:#303030;--act:#FF8A3D}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,sans-serif}
+.hd{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;line-height:.95;margin:0}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px;color:var(--fg);text-decoration:none;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.cta{align-self:flex-start;min-height:48px;display:flex;align-items:center;padding:0 22px;border-radius:999px;background:#FF7A1A;color:#141414;font-weight:700}
+@media (prefers-reduced-motion: reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<main style="max-width: 1000px; margin: 0 auto; padding: 64px 20px">
+<p style="margin: 0 0 14px; color: var(--act); font-weight: 700; letter-spacing: 3px; font-size: 13px">PROPUESTAS WEB · KUANTISDEV</p>
+<h1 class="hd" style="font-size: clamp(46px, 8vw, 88px)">Moto Partes <span style="color: var(--act)">Montería</span></h1>
+<p style="margin: 20px 0 40px; max-width: 620px; font-size: 18px; line-height: 1.6; color: var(--mut)">Dos propuestas de página web con animación al hacer scroll, modo claro u oscuro según el teléfono, consulta rápida de inventario y pedido por WhatsApp.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px">
+<a class="card" href="turbo/">
+<span class="hd" style="font-size: 44px">A · <span style="color: var(--act)">Turbo</span></span>
+<span style="color: var(--mut); line-height: 1.55">Estilo recto y de alto contraste, con líneas de velocidad y franja de marcas. El inventario se abre en un panel lateral y la vista rápida en una ventana central.</span>
+<span class="cta">Ver propuesta A</span>
+</a>
+<a class="card" href="ruta/">
+<span class="hd" style="font-size: 44px">B · <span style="color: var(--act)">Ruta</span></span>
+<span style="color: var(--mut); line-height: 1.55">Estilo redondeado: una moto recorre la carretera al bajar. La consulta rápida está en la portada y los resultados suben como hoja inferior, al estilo de una app.</span>
+<span class="cta">Ver propuesta B</span>
+</a>
+</div>
+<p style="margin: 36px 0 0; font-size: 14px; color: var(--mut); line-height: 1.6">Precios y existencias de ejemplo. Para revisar un tema fijo agrega <code>?tema=claro</code> o <code>?tema=oscuro</code> al final de la dirección.<br>Diseñado por <a href="https://kuantisdev.com" style="color: var(--act)">KuantisDev</a>.</p>
+</main>
+</body>
+</html>

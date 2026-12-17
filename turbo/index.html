@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Propuesta A · Turbo – Moto Partes Montería</title>
+<meta name="description" content="Repuestos para moto en el centro de Montería. Consulta el inventario y pide por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:var(--bg)}*{box-sizing:border-box}
+html{--bg:#F6F4F0;--sf:#FFFFFF;--sf2:#ECE7DF;--fg:#141414;--mut:#4A4A4A;--ln:#D9D2C7;--acc:#FF7A1A;--act:#B23A08;--ok:#15803D;--bad:#B91C1C}
+html.t-oscuro{--bg:#0E0E0E;--sf:#181818;--sf2:#232323;--fg:#F5F5F5;--mut:#BDBDBD;--ln:#303030;--act:#FF8A3D;--ok:#4ADE80;--bad:#F87171}
+@media (prefers-color-scheme: dark){html.t-auto{--bg:#0E0E0E;--sf:#181818;--sf2:#232323;--fg:#F5F5F5;--mut:#BDBDBD;--ln:#303030;--act:#FF8A3D;--ok:#4ADE80;--bad:#F87171}}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ln);background:var(--sf);color:var(--fg);font:600 15px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#141414}
+.st{font-size:13px;font-weight:600}.st.si{color:var(--ok)}.st.no{color:var(--bad)}
+.hd{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;line-height:.95;margin:0}
+@keyframes zoom{from{left:100%}to{left:-60%}}
+@keyframes rv{from{opacity:0;transform:translateX(-90px) skewX(-14deg)}}
+@keyframes up{from{opacity:0;transform:translateY(60px)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes grow{from{transform:scaleX(0)}}
+.sl{animation:zoom 1.4s linear infinite;opacity:.2}
+@supports (animation-timeline: view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 35%}.up{animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 30%}.mq{animation:mq linear both;animation-timeline:scroll(root)}.bar{animation:grow linear both;animation-timeline:scroll(root)}}
+@media (prefers-reduced-motion: reduce){.sl,.rv,.up,.mq,.bar{animation:none}}
+</style>
+</head>
+<body>
+
+<div class="root" style="font-family: Inter, system-ui, sans-serif; background: var(--bg); color: var(--fg); min-height: 100vh">
+
+<header style="position: sticky; top: 0; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--ln)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px">
+<div class="hd" style="font-size: 26px">Moto<span style="color: var(--act)">partes</span> Montería</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<button type="button" data-act="abrir" style="min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1.5px solid var(--fg); background: transparent; color: var(--fg); font: 700 15px Inter, sans-serif; cursor: pointer">Consultar inventario</button>
+<a href="#" data-wa target="_blank" rel="noopener" style="min-height: 44px; display: flex; align-items: center; padding: 0 16px; border-radius: 8px; background: var(--acc); color: #141414; font-weight: 700; font-size: 15px; text-decoration: none">WhatsApp</a>
+</div>
+</div>
+<div class="bar" style="height: 4px; background: var(--acc); transform-origin: left"></div>
+</header>
+
+<section style="position: relative; overflow: hidden; padding: 80px 20px 90px">
+<div aria-hidden="true" style="position: absolute; inset: 0">
+<div class="sl" style="position: absolute; top: 16%; left: 0; width: 45%; height: 3px; background: var(--acc)"></div>
+<div class="sl" style="position: absolute; top: 40%; left: 0; width: 30%; height: 2px; background: var(--mut); animation-duration: .9s"></div>
+<div class="sl" style="position: absolute; top: 66%; left: 0; width: 55%; height: 2px; background: var(--acc); animation-duration: 1.8s"></div>
+<div class="sl" style="position: absolute; top: 86%; left: 0; width: 35%; height: 3px; background: var(--mut); animation-duration: 1.1s"></div>
+</div>
+<div style="position: relative; max-width: 1200px; margin: 0 auto">
+<p style="margin: 0 0 16px; color: var(--act); font-weight: 700; letter-spacing: 3px; font-size: 13px">REPUESTOS PARA MOTO · CENTRO DE MONTERÍA</p>
+<h1 class="hd" style="font-size: clamp(50px, 9vw, 120px)">Repuestos que te<br><span style="color: var(--act)">mantienen rodando</span></h1>
+<p style="margin: 24px 0 30px; max-width: 540px; font-size: 18px; line-height: 1.55; color: var(--mut)">Consulta si tenemos el repuesto de tu moto, mira el precio de referencia y pídelo por WhatsApp en un minuto.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<button type="button" data-act="abrir" style="min-height: 52px; padding: 0 24px; border: 0; border-radius: 8px; background: var(--acc); color: #141414; font: 700 17px Inter, sans-serif; cursor: pointer">Buscar mi repuesto</button>
+<a href="#visita" style="min-height: 52px; display: flex; align-items: center; padding: 0 22px; border-radius: 8px; border: 2px solid var(--fg); color: var(--fg); font-weight: 700; font-size: 17px; text-decoration: none">Cómo llegar</a>
+</div>
+<div style="margin-top: 48px; display: flex; flex-wrap: wrap; gap: 36px">
+<div><div class="hd" style="font-size: 44px; color: var(--act)">4,7 ★</div><div style="color: var(--mut); font-size: 14px">96 reseñas en Google</div></div>
+<div><div class="hd" style="font-size: 44px">7:00 – 6:00</div><div style="color: var(--mut); font-size: 14px">Horario de atención</div></div>
+<div><div class="hd" style="font-size: 44px">Cra 3 # 40-15</div><div style="color: var(--mut); font-size: 14px">Centro, Montería</div></div>
+</div>
+</div>
+</section>
+
+<div style="background: var(--acc); color: #141414; overflow: hidden; padding: 16px 0; transform: skewY(-2deg)">
+<div class="mq hd" style="display: flex; gap: 52px; width: max-content; font-size: 40px; white-space: nowrap">
+<span>AKT</span><span>Bajaj</span><span>Yamaha</span><span>Honda</span><span>Suzuki</span><span>TVS</span><span>Hero</span><span>Auteco</span>
+<span>AKT</span><span>Bajaj</span><span>Yamaha</span><span>Honda</span><span>Suzuki</span><span>TVS</span><span>Hero</span><span>Auteco</span>
+</div>
+</div>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 90px 20px 40px">
+<h2 class="hd rv" style="font-size: 60px; margin-bottom: 32px">Lo que <span style="color: var(--act)">encuentras</span></h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px">
+<button type="button" class="up" data-act="linea" data-arg="Frenos" style="text-align: left; background: var(--sf); border: 1px solid var(--ln); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px; color: var(--fg); font-family: inherit; cursor: pointer">
+<span class="hd" style="font-size: 20px; color: var(--act)">01</span>
+<span style="font-weight: 700; font-size: 21px">Frenos</span>
+<span style="color: var(--mut); font-size: 15px; line-height: 1.5">Pastillas, bandas, discos y líquido de frenos.</span>
+<span style="color: var(--act); font-weight: 700; font-size: 14px">Ver en inventario →</span>
+</button>
+<button type="button" class="up" data-act="linea" data-arg="Transmisión" style="text-align: left; background: var(--sf); border: 1px solid var(--ln); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px; color: var(--fg); font-family: inherit; cursor: pointer">
+<span class="hd" style="font-size: 20px; color: var(--act)">02</span>
+<span style="font-weight: 700; font-size: 21px">Transmisión</span>
+<span style="color: var(--mut); font-size: 15px; line-height: 1.5">Kits de arrastre, cadenas, piñones y guayas.</span>
+<span style="color: var(--act); font-weight: 700; font-size: 14px">Ver en inventario →</span>
+</button>
+<button type="button" class="up" data-act="linea" data-arg="Motor" style="text-align: left; background: var(--sf); border: 1px solid var(--ln); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px; color: var(--fg); font-family: inherit; cursor: pointer">
+<span class="hd" style="font-size: 20px; color: var(--act)">03</span>
+<span style="font-weight: 700; font-size: 21px">Motor</span>
+<span style="color: var(--mut); font-size: 15px; line-height: 1.5">Filtros, empaques y repuestos de mantenimiento.</span>
+<span style="color: var(--act); font-weight: 700; font-size: 14px">Ver en inventario →</span>
+</button>
+<button type="button" class="up" data-act="linea" data-arg="Eléctrico" style="text-align: left; background: var(--sf); border: 1px solid var(--ln); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px; color: var(--fg); font-family: inherit; cursor: pointer">
+<span class="hd" style="font-size: 20px; color: var(--act)">04</span>
+<span style="font-weight: 700; font-size: 21px">Eléctrico</span>
+<span style="color: var(--mut); font-size: 15px; line-height: 1.5">Baterías, bujías, bombillos LED y direccionales.</span>
+<span style="color: var(--act); font-weight: 700; font-size: 14px">Ver en inventario →</span>
+</button>
+<button type="button" class="up" data-act="linea" data-arg="Lubricantes" style="text-align: left; background: var(--sf); border: 1px solid var(--ln); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px; color: var(--fg); font-family: inherit; cursor: pointer">
+<span class="hd" style="font-size: 20px; color: var(--act)">05</span>
+<span style="font-weight: 700; font-size: 21px">Lubricantes</span>
+<span style="color: var(--mut); font-size: 15px; line-height: 1.5">Aceites 2T y 4T y aditivos.</span>
+<span style="color: var(--act); font-weight: 700; font-size: 14px">Ver en inventario →</span>
+</button>
+
+</div>
+</section>
+
+<section id="visita" style="max-width: 1200px; margin: 0 auto; padding: 70px 20px 110px">
+<div class="up" style="background: var(--sf); border: 1px solid var(--ln); border-radius: 16px; padding: 40px; display: flex; flex-wrap: wrap; gap: 28px; justify-content: space-between; align-items: center">
+<div>
+<h2 class="hd" style="font-size: 52px; margin-bottom: 12px">Visítanos</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; color: var(--mut)">Carrera 3 # 40-15, Centro, Montería, Córdoba<br>7:00 a. m. – 6:00 p. m. · Tel. +57 310 602 6826</p>
+</div>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Moto+Partes+Monter%C3%ADa" target="_blank" rel="noopener" style="min-height: 52px; display: flex; align-items: center; padding: 0 22px; border-radius: 8px; background: var(--fg); color: var(--bg); font-weight: 700; text-decoration: none">Abrir en Google Maps</a>
+</div>
+<p style="margin: 28px 0 0; text-align: center; font-size: 13px; color: var(--mut)">Moto Partes Montería · Página diseñada por KuantisDev · Precios y existencias de ejemplo</p>
+</section>
+
+<div id="dyn"></div>
+</div>
+<script src="../assets/inventario.js"></script>
+<script>
+const X = '<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 3l12 12M15 3L3 15"/></svg>';
+const btnX = (act, label) => '<button type="button" data-act="' + act + '" aria-label="' + label + '" style="width:44px;height:44px;flex:none;border-radius:8px;border:1px solid var(--ln);background:var(--sf);color:var(--fg);cursor:pointer">' + X + '</button>';
+const lbl = (t) => '<div style="flex:none;font-size:13px;font-weight:700;color:var(--mut)">' + t + '</div>';
+const fila = (h) => '<div style="flex:none;display:flex;flex-wrap:wrap;gap:8px">' + h + '</div>';
+iniciar((v) => {
+  let h = '';
+  if (!S.menu) h += '<button type="button" data-act="abrir" style="position:fixed;right:18px;bottom:18px;z-index:30;min-height:56px;padding:0 22px;border:0;border-radius:999px;background:var(--fg);color:var(--bg);font:700 16px Inter,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.3);cursor:pointer">Inventario · ' + v.und + '</button>';
+  if (S.menu) {
+    const res = v.res.map((r) => '<div style="flex:none;background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:12px 14px;display:flex;gap:10px;align-items:center"><div style="flex:1;min-width:0"><div style="font-weight:700;font-size:15px">' + esc(r.n) + '</div><div style="font-size:13px;color:var(--mut);margin:2px 0 4px">' + esc(r.moto) + ' · <span style="font-weight:700;color:var(--fg)">' + r.precio + '</span></div><div class="' + r.stCls + '">' + r.st + '</div></div>'
+      + '<button type="button" data-act="ver" data-arg="' + r.id + '" style="min-height:44px;padding:0 12px;border-radius:8px;border:1.5px solid var(--ln);background:transparent;color:var(--fg);font:600 14px Inter,sans-serif;cursor:pointer">Vista rápida</button>'
+      + (r.canAdd ? '<button type="button" data-act="inc" data-arg="' + r.id + '" aria-label="Agregar al pedido" style="width:44px;height:44px;border:0;border-radius:8px;background:var(--acc);color:#141414;font-size:22px;font-weight:700;cursor:pointer">+</button>' : '') + '</div>').join('');
+    const cart = S.cartOpen && v.cart.length ? v.cart.map((it) => '<div style="display:flex;justify-content:space-between;gap:10px;font-size:14px"><span>' + it.q + ' × ' + esc(it.n) + ' · ' + esc(it.moto) + '</span><strong>' + it.sub + '</strong></div>').join('') : '';
+    h += '<div style="position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.5);display:flex;justify-content:flex-end"><div role="dialog" aria-modal="true" aria-label="Consultar inventario" style="width:100%;max-width:460px;height:100%;background:var(--bg);display:flex;flex-direction:column">'
+      + '<div style="padding:16px 18px;border-bottom:1px solid var(--ln);display:flex;justify-content:space-between;align-items:center;gap:10px"><div class="hd" style="font-size:30px">Consultar <span style="color:var(--act)">inventario</span></div>' + btnX('cerrar', 'Cerrar') + '</div>'
+      + '<div style="flex:1;min-height:0;overflow-y:auto;padding:16px 18px;display:flex;flex-direction:column;gap:14px">'
+      + lbl('1 · MARCA') + fila(chips(v.marcas, 'marca'))
+      + (v.modelos.length ? lbl('2 · MODELO') + fila(chips(v.modelos, 'modelo')) : '')
+      + '<label for="mq" style="flex:none;font-size:13px;font-weight:700;color:var(--mut)">3 · ¿QUÉ BUSCAS?</label><input id="mq" data-q value="' + esc(S.q) + '" autocomplete="off" placeholder="pastillas, cadena, aceite…" style="flex:none;height:46px;border-radius:10px;border:1.5px solid var(--ln);background:var(--sf);color:var(--fg);padding:0 14px;font:400 16px Inter,sans-serif">'
+      + fila(chips(v.cats, 'cat')) + '<div style="flex:none;font-size:13px;color:var(--mut)">' + esc(v.resumen) + '</div>' + res
+      + (v.sinRes ? '<p style="margin:0;color:var(--mut)">No lo vemos en el inventario. Escríbenos y te lo conseguimos.</p>' : '') + '</div>'
+      + '<div style="border-top:1px solid var(--ln);padding:14px 18px;display:flex;flex-direction:column;gap:10px;background:var(--sf)">' + cart
+      + '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><button type="button" data-act="carrito" aria-expanded="' + S.cartOpen + '" style="min-height:44px;border:0;background:transparent;color:var(--fg);font:700 15px Inter,sans-serif;padding:0;cursor:pointer">Tu pedido: ' + v.und + ' · ' + v.total + '</button>'
+      + (v.cart.length ? '<a href="' + v.waPedido + '" target="_blank" rel="noopener" style="min-height:46px;display:flex;align-items:center;padding:0 16px;border-radius:8px;background:#25D366;color:#0B2E17;font-weight:700;text-decoration:none">Enviar por WhatsApp</a>' : '') + '</div></div></div></div>';
+  }
+  if (v.quick) {
+    const q = v.quick;
+    h += '<div style="position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:16px"><div role="dialog" aria-modal="true" aria-label="Vista rápida" style="width:100%;max-width:420px;background:var(--bg);border-radius:16px;overflow:hidden;border:1px solid var(--ln)">'
+      + '<div style="background:var(--sf2);padding:22px;display:flex;justify-content:space-between;align-items:flex-start;gap:10px"><div><div style="font-size:12px;font-weight:700;letter-spacing:1.5px;color:var(--act);text-transform:uppercase">' + esc(q.c) + '</div><div class="hd" style="font-size:34px;margin-top:6px">' + esc(q.n) + '</div></div>' + btnX('cerrarQuick', 'Cerrar vista rápida') + '</div>'
+      + '<div style="padding:20px 22px;display:flex;flex-direction:column;gap:12px"><div style="font-size:15px;line-height:1.5;color:var(--mut)">' + esc(q.d) + '</div><div style="font-size:15px">Compatible con <strong>' + esc(q.moto) + '</strong></div>'
+      + '<div style="display:flex;justify-content:space-between;align-items:baseline"><span class="hd" style="font-size:40px">' + q.precio + '</span><span class="' + q.stCls + '">' + q.st + '</span></div><div style="display:flex;gap:10px;flex-wrap:wrap">'
+      + (q.canAdd ? '<button type="button" data-act="inc" data-arg="' + q.id + '" style="flex:1 1 160px;min-height:48px;border:0;border-radius:8px;background:var(--acc);color:#141414;font:700 16px Inter,sans-serif;cursor:pointer">Agregar al pedido (' + q.q + ')</button>' : '')
+      + '<a href="' + v.waQuick + '" target="_blank" rel="noopener" style="flex:1 1 160px;min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:8px;border:1.5px solid var(--fg);color:var(--fg);font-weight:700;text-decoration:none">Preguntar por WhatsApp</a></div></div></div></div>';
+  }
+  document.getElementById('dyn').innerHTML = h;
+});
+</script>
+</body>
+</html>
